@@ -6,56 +6,96 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080606">
 <title>HUZZI ❤️ RIMMI | Forever 2027</title>
+
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:#080606;color:#fff;font-family:Georgia,serif;overflow-x:hidden}
+body{
+ background:#080606;color:#fff;font-family:Georgia,serif;
+ overflow-x:hidden
+}
 :root{--gold:#e5c477;--red:#a71935}
 section{padding:75px 20px;text-align:center}
 h1,h2{color:var(--gold);letter-spacing:2px}
 p{line-height:1.9}
 .small{color:var(--gold);letter-spacing:4px;font-size:12px;margin:20px}
+
 button{
  background:linear-gradient(135deg,#f0d48a,#a97925);
- color:#170e08;border:0;padding:15px 30px;border-radius:30px;
- font-size:16px;font-weight:bold;cursor:pointer;margin:15px;transition:.3s
+ color:#170e08;border:0;padding:15px 30px;
+ border-radius:30px;font-size:16px;font-weight:bold;
+ cursor:pointer;margin:15px;transition:.3s
 }
 button:hover{transform:scale(1.06)}
+
 #intro{
  min-height:100vh;display:flex;flex-direction:column;
  justify-content:center;align-items:center;
  background:radial-gradient(ellipse,#51101d,#10090a 65%,#050505)
 }
-.year{font-size:clamp(75px,18vw,135px);color:var(--gold);text-shadow:0 0 35px #c99b43}
+.year{
+ font-size:clamp(75px,18vw,135px);
+ color:var(--gold);text-shadow:0 0 35px #c99b43
+}
 #intro h1{font-size:clamp(35px,8vw,70px);margin:15px}
-#surprise{display:none;min-height:100vh;background:radial-gradient(#50101d,#080606)}
-.message{max-width:720px;margin:30px auto;font-size:19px;line-height:2}
+
+#surprise{
+ display:none;min-height:100vh;
+ background:radial-gradient(#50101d,#080606)
+}
+.message{
+ max-width:720px;margin:30px auto;
+ font-size:19px;line-height:2
+}
+
 #memories{background:#10090b}
-.gallery{max-width:1100px;margin:35px auto;display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+.gallery{
+ max-width:1100px;margin:35px auto;
+ display:grid;grid-template-columns:repeat(2,1fr);gap:13px
+}
 .gallery img{
- width:100%;height:230px;object-fit:cover;border-radius:13px;
- border:1px solid #b38a42;box-shadow:0 5px 20px #000;transition:.3s
+ width:100%;height:230px;object-fit:cover;
+ border-radius:13px;border:1px solid #b38a42;
+ box-shadow:0 5px 20px #000;transition:.3s
 }
 .gallery img:hover{transform:scale(1.025)}
-.videos{max-width:1000px;margin:30px auto;display:grid;grid-template-columns:1fr;gap:22px}
-.video-card{background:#1a1011;padding:10px;border:1px solid #a9823c;border-radius:15px}
-.video-card video{width:100%;display:block;border-radius:10px;background:#000}
+
+.videos{
+ max-width:1000px;margin:30px auto;
+ display:grid;grid-template-columns:1fr;gap:22px
+}
+.video-card{
+ background:#1a1011;padding:10px;
+ border:1px solid #a9823c;border-radius:15px
+}
+.video-card video{
+ width:100%;display:block;border-radius:10px;background:#000
+}
 .video-card p{color:var(--gold);padding:10px}
+
 #letter{background:linear-gradient(#190a0e,#080606)}
 .letter{
- max-width:700px;margin:30px auto;padding:30px;border:1px solid var(--gold);
- border-radius:16px;background:#1b1011;font-size:18px;line-height:2
+ max-width:700px;margin:30px auto;padding:30px;
+ border:1px solid var(--gold);border-radius:16px;
+ background:#1b1011;font-size:18px;line-height:2
 }
-#forever{background:radial-gradient(#41101b,#080606);min-height:85vh}
+
+#forever{
+ background:radial-gradient(#41101b,#080606);
+ min-height:85vh
+}
 #secret{
  display:none;color:var(--gold);font-size:18px;line-height:2;
  margin:25px auto;max-width:760px;text-align:left;
- padding:28px;border:1px solid var(--gold);border-radius:16px;background:#1b1011
+ padding:28px;border:1px solid var(--gold);
+ border-radius:16px;background:#1b1011
 }
-#secret p{margin-bottom:18px}
+#secret p{margin-bottom:20px}
 #secret .signoff{text-align:center;color:var(--gold);font-weight:bold}
+
 footer{padding:35px;text-align:center;color:var(--gold)}
 canvas{position:fixed;inset:0;pointer-events:none;z-index:5}
+
 @media(min-width:650px){
  .gallery{grid-template-columns:repeat(3,1fr)}
  .videos{grid-template-columns:repeat(2,1fr)}
@@ -68,10 +108,12 @@ canvas{position:fixed;inset:0;pointer-events:none;z-index:5}
 }
 </style>
 </head>
+
 <body>
 
 <canvas id="fireworks"></canvas>
 
+<!-- WELCOME SCREEN -->
 <section id="intro">
  <div class="small">A SPECIAL GIFT FOR MY WIFE</div>
  <div class="year">2027</div>
@@ -81,30 +123,37 @@ canvas{position:fixed;inset:0;pointer-events:none;z-index:5}
  <button onclick="openSurprise()">OPEN YOUR SURPRISE ❤️</button>
 </section>
 
+<!-- NEW YEAR SURPRISE -->
 <section id="surprise">
  <div class="small">WELCOME TO OUR NEW CHAPTER</div>
  <h2>HAPPY NEW YEAR, MY LOVE! ❤️</h2>
+
  <div class="message">
-  My Dearest Rimmi,<br><br>
-  Another beautiful year begins, and I want you to know
-  that you are my favourite part of every year.
-  Your smile makes my world brighter, your presence
-  makes my days beautiful, and your love makes my life
-  feel complete.<br><br>
-  I don't know what 2027 has planned for us, but I know
-  that I want to experience every moment with you.
-  Through happiness, challenges, dreams and adventures,
-  I want us to keep choosing each other.<br><br>
-  You are my today, my tomorrow and my favourite
-  forever. I LOVE YOU, RIMMI! ❤️
+ My Dearest Rimmi,<br><br>
+ Another beautiful year begins, and I want you to know
+ that you are my favourite part of every year.
+ Your smile makes my world brighter, your presence
+ makes my days beautiful, and your love makes my life
+ feel complete.<br><br>
+
+ I don't know what 2027 has planned for us, but I know
+ that I want to experience every moment with you.
+ Through happiness, challenges, dreams and adventures,
+ I want us to keep choosing each other.<br><br>
+
+ You are my today, my tomorrow and my favourite
+ forever. I LOVE YOU, RIMMI! ❤️
  </div>
+
  <button onclick="go('memories')">NEXT ❤️</button>
 </section>
 
+<!-- OUR MEMORIES -->
 <section id="memories">
  <div class="small">OUR LITTLE WORLD</div>
  <h2>OUR BEAUTIFUL MEMORIES ❤️</h2>
  <p>Every picture has a story. Every moment has a memory.</p>
+
  <div class="gallery">
   <img src="photo%20(1).jpeg" alt="Our memory 1" loading="lazy">
   <img src="photo%20(2).jpeg" alt="Our memory 2" loading="lazy">
@@ -127,6 +176,7 @@ canvas{position:fixed;inset:0;pointer-events:none;z-index:5}
  <div class="small">OUR SPECIAL MOMENTS 🎬</div>
  <h2>20 MEMORIES, ONE LOVE</h2>
  <p>These little moments will always be special to us.</p>
+
  <div class="videos">
   <div class="video-card"><video controls playsinline preload="none" src="video1%20(1).mp4"></video><p>Memory 01 ❤️</p></div>
   <div class="video-card"><video controls playsinline preload="none" src="video1%20(2).mp4"></video><p>Memory 02 ❤️</p></div>
@@ -149,53 +199,200 @@ canvas{position:fixed;inset:0;pointer-events:none;z-index:5}
   <div class="video-card"><video controls playsinline preload="none" src="video1%20(19).mp4"></video><p>Memory 19 ❤️</p></div>
   <div class="video-card"><video controls playsinline preload="none" src="video1%20(20).mp4"></video><p>Memory 20 ❤️</p></div>
  </div>
+
  <button onclick="go('letter')">NEXT ❤️</button>
 </section>
 
+<!-- LOVE LETTER -->
 <section id="letter">
  <div class="small">WORDS FROM MY HEART</div>
  <h2>A LETTER FOR MY WIFE 💌</h2>
+
  <div class="letter">
-  My Beautiful Rimmi,<br><br>
-  If I could make one wish for this new year, it would
-  be to see you happy every single day.<br><br>
-  I promise to keep making memories with you, to stand
-  beside you, to listen to you and to remind you how
-  precious you are to me.<br><br>
-  I may not be perfect, but my love for you is genuine.
-  I want to grow with you, laugh with you, dream with
-  you and build a beautiful future together.<br><br>
-  Thank you for being my happiness, my peace and my
-  favourite person.<br><br>
-  Forever yours,<br>
-  <span style="color:#e5c477">HUZZI ❤️</span>
+ My Beautiful Rimmi,<br><br>
+
+ If I could make one wish for this new year, it would
+ be to see you happy every single day.<br><br>
+
+ I promise to keep making memories with you, to stand
+ beside you, to listen to you and to remind you how
+ precious you are to me.<br><br>
+
+ I may not be perfect, but my love for you is genuine.
+ I want to grow with you, laugh with you, dream with
+ you and build a beautiful future together.<br><br>
+
+ Thank you for being my happiness, my peace and my
+ favourite person.<br><br>
+
+ Forever yours,<br>
+ <span style="color:#e5c477">HUZZI ❤️</span>
  </div>
+
  <button onclick="go('forever')">ONE LAST SURPRISE ❤️</button>
 </section>
 
+<!-- FINAL SECRET -->
 <section id="forever">
  <div class="small">MY ONLY WISH</div>
  <h2>365 NEW DAYS</h2>
  <h2>ONE FOREVER LOVE ❤️</h2>
+
  <div class="message">
-  New year, new dreams, new memories...
-  But the same girl, the same love and the same promise.
-  I WANT YOU IN EVERY CHAPTER OF MY LIFE.
+ New year, new dreams, new memories...
+ But the same girl, the same love and the same promise.
+ I WANT YOU IN EVERY CHAPTER OF MY LIFE.
  </div>
+
  <button onclick="showSecret()">CLICK FOR A SECRET ❤️</button>
 
  <div id="secret">
+
   <p><strong>Begum ❤️</strong></p>
-  <p>Sab se pehle toh bohot saara pyaar, bohot saari mohabbat aapke liye. Meri mohabbat aapse shuru hokar aap par hi khatam hoti hai. Aapke liye toh jaan bhi waar doon, meri Begum. ❤️</p>
-  <p>Lekin Begum, ek baar meri baaton ko sukoon se, tasalli se suniyega. Kabhi samajhne ki koshish kijiye ke mere dil mein kya kya chal raha hota hai, mere dimaag mein kitni baatein chal rahi hoti hain. Mera yaqeen kijiye, waqai mujhse aapke baghair nahi raha jaata.</p>
-  <p>Aapke bina mera din aisa lag raha tha jaise kisi ne meri saari khushiyan mujhse cheen li hon. Jab jab aap gussa hokar mujhe akela chhor kar chali jaati hain, toh andar se bohot takleef hoti hai. Main har baar, har cheez mein aapke liye pehel karta hoon, aapko manata hoon, kyunke main aapko kisi bhi haal mein khona nahi chahta. Main aapke baghair apni zindagi ka tasavvur bhi nahi karna chahta, Begum.</p>
-  <p>Please, meri khatir ek baar apne mustaqbil ke baare mein bhi sochiye. Aap bhi toh chahti hain na ke aapko ek aisa humsafar mile jo aapki zindagi ko khoobsurat banaye, jo saari zindagi aapke shaana-ba-shaana khara rahe, jo aapki ek awaaz par aapke paas aa jaye. Toh phir aapka husband, yani aapka Huzzi, kya aapke liye aisa nahi karna chahta? ❤️</p>
-  <p>Begum, please apni Mama ko manane ki koshish kijiye. Main jaanta hoon ghar walon ko manana aasaan nahi hota. Lekin aap samajhdaar hain, aapko pata hai ke kabhi kabhi maa-baap apne bachon ki khushi dekh kar apna faisla badal bhi dete hain.</p>
-  <p>Agar aap khud hi koshish nahi karengi toh phir hum aage kaise barhenge? Ek baar mana kar diya toh iska matlab yeh toh nahi ke hum umeed hi chhor dein. Aap himmat toh kijiye, Begum. Pyaar se, sabr se, baar baar apni baat samjhane ki koshish toh kijiye.</p>
-  <p>Maine bhi toh apni Mama ko manane ke liye kitni koshish ki thi. Main bhi roz kehta tha ke mujhe Rimsha se shaadi karni hai, mujhe Rimsha hi chahiye. Maine bhi zid ki, apni baat par khara raha aur aakhirkar apne ghar walon ko mana liya.</p>
-  <p>Toh Begum, aap bhi meri khatir ek baar dil se koshish kijiye na. Main chahta hoon ke hum dono mil kar apne is rishte ko ek khoobsurat anjaam tak le kar jayein.</p>
-  <p>Main aapse bohot mohabbat karta hoon, Begum. Main aapko khona nahi chahta. Bas chahta hoon ke ek din hum dono saath kharay hon, aur humein yaad aaye ke humne apni mohabbat ke liye kitni koshish ki thi.</p>
-  <p class="signoff">Hamesha aapka,<br>Aapka Huzzi ❤️</p>
+
+  <p>
+  Sab se pehle toh bohot saara pyaar, bohot saari mohabbat
+  aapke liye. Meri mohabbat aapse shuru hokar aap par hi
+  khatam hoti hai. Aapke liye toh jaan bhi waar doon,
+  meri Begum. ❤️
+  </p>
+
+  <p>
+  Lekin Begum, ek baar meri baaton ko sukoon se, tasalli se
+  suniyega. Kabhi samajhne ki koshish kijiye ke mere dil mein
+  kya kya chal raha hota hai, mere dimaag mein kitni baatein
+  chal rahi hoti hain. Mera yaqeen kijiye, waqai mujhse
+  aapke baghair nahi raha jaata.
+  </p>
+
+  <p>
+  Aapke bina mera din aisa lag raha tha jaise kisi ne meri
+  saari khushiyan mujhse cheen li hon. Jab jab aap gussa
+  hokar mujhe akela chhor kar chali jaati hain, toh andar se
+  bohot takleef hoti hai. Main har baar, har cheez mein
+  aapke liye pehel karta hoon, aapko manata hoon, kyunke
+  main aapko kisi bhi haal mein khona nahi chahta. Main
+  aapke baghair apni zindagi ka tasavvur bhi nahi karna
+  chahta, Begum.
+  </p>
+
+  <p>
+  Please, meri khatir ek baar apne mustaqbil ke baare mein
+  bhi sochiye. Aap bhi toh chahti hain na ke aapko ek aisa
+  humsafar mile jo aapki zindagi ko khoobsurat banaye, jo
+  saari zindagi aapke shaana-ba-shaana khara rahe, jo
+  aapki ek awaaz par aapke paas aa jaye. Toh phir aapka
+  husband, yani aapka Huzzi, kya aapke liye aisa nahi
+  karna chahta? ❤️
+  </p>
+
+  <p>
+  Begum, please apni Mama ko manane ki koshish kijiye.
+  Main jaanta hoon ghar walon ko manana aasaan nahi hota.
+  Lekin aap samajhdaar hain, aapko pata hai ke kabhi kabhi
+  maa-baap apne bachon ki khushi dekh kar apna faisla
+  badal bhi dete hain.
+  </p>
+
+  <p>
+  Agar aap khud hi koshish nahi karengi toh phir hum aage
+  kaise barhenge? Ek baar mana kar diya toh iska matlab
+  yeh toh nahi ke hum umeed hi chhor dein. Aap himmat toh
+  kijiye, Begum. Pyaar se, sabr se, baar baar apni baat
+  samjhane ki koshish toh kijiye.
+  </p>
+
+  <p>
+  Maine bhi toh apni Mama ko manane ke liye kitni koshish
+  ki thi. Main bhi roz kehta tha ke mujhe Rimsha se shaadi
+  karni hai, mujhe Rimsha hi chahiye. Maine bhi zid ki,
+  apni baat par khara raha aur aakhirkar apne ghar walon
+  ko mana liya.
+  </p>
+
+  <p>
+  Toh Begum, aap bhi meri khatir ek baar dil se koshish
+  kijiye na. Main chahta hoon ke hum dono mil kar apne
+  is rishte ko ek khoobsurat anjaam tak le kar jayein.
+  </p>
+
+  <p>
+  <strong>Ab doosri baat, Begum, please meri is baat ko
+  bhi samajhne ki koshish kijiye.</strong>
+  </p>
+
+  <p>
+  Dekhiye yaar, main hamesha se ek naram dil insaan raha
+  hoon. Chhoti se chhoti baat bhi kabhi kabhi mujhe bohot
+  hurt kar deti hai. Please, pehle meri baat sukoon se
+  suniyega. Mujhe pata hai ke kuch aadatein hoti hain
+  jinhein badalne mein waqt lagta hai, aur main ye bhi
+  samajhta hoon ke har cheez ek din mein theek nahi hoti.
+  Lekin Begum, meri feelings ko bhi toh samajhiye na.
+  </p>
+
+  <p>
+  Aap ek baar khud ko meri jagah rakh kar dekhiye aur
+  mujhe apni jagah rakh kar sochiye. Aap mujhse bepanah
+  mohabbat karti hain, aur main bhi aapse utni hi mohabbat
+  karta hoon. Ab agar main aapki jagah hota aur aapke
+  saath wohi sab karta jo kabhi kabhi mere saath hota hai,
+  toh kya aapko hurt nahi hota? Kya aapko bura nahi lagta?
+  </p>
+
+  <p>
+  Aap sochiye na, jab aap kisi par itni mohabbat lutati
+  hain, uske liye itna kuch karti hain aur badle mein
+  kuch aisa mehsoos hota hai jo aapke dil ko takleef de,
+  toh aapko bhi toh dukh hoga na? Bas main chahta hoon
+  ke aap meri feelings ko bhi usi tarah samjhein.
+  </p>
+
+  <p>
+  Begum, please meri baat ko pyaar se suniyega. Jab main
+  apni koi baat samjhane ki koshish karta hoon aur aap
+  mujh par shout karne lag jaati hain, gussa ho jaati hain,
+  ya phir baat ko samajhne aur uska hal nikalne ke bajaye
+  mujhe akela chhor kar chali jaati hain, toh mujhe bohot
+  takleef hoti hai.
+  </p>
+
+  <p>
+  Main chahta hoon ke hum dono baith kar baat karein,
+  ek doosre ko samjhein, agar koi masla hai toh mil kar
+  uska hal nikalein. Aisa na ho ke aap gussa hokar alag
+  ho jaayein aur main akela baith kar rota rahoon.
+  </p>
+
+  <p>
+  Mujhe pata hai ke aapko meri aadaton ke baare mein
+  A to Z sab kuch pata hai. Aap jaanti hain ke main kaisa
+  hoon, meri feelings kaisi hain aur main aapse kitni
+  mohabbat karta hoon. Isliye Begum, mujhe aapse zyada
+  kuch nahi chahiye. Bas meri baaton ko samajhne ki
+  koshish kijiye, mujhe bhi apni feelings batane ka mauqa
+  dijiye aur jab kabhi koi baat buri lage toh mujhse
+  pyaar se baat kijiye.
+  </p>
+
+  <p>
+  <strong>Gussa hona alag baat hai, meri jaan, lekin ek
+  doosre ko samajhna aur ek doosre ka saath dena bhi toh
+  zaroori hai na? ❤️</strong>
+  </p>
+
+  <p>
+  Main aapse bohot mohabbat karta hoon, Begum. Main
+  aapko khona nahi chahta. Bas chahta hoon ke ek din
+  hum dono saath kharay hon, aur humein yaad aaye ke
+  humne apni mohabbat ke liye kitni koshish ki thi.
+  </p>
+
+  <p class="signoff">
+  Hamesha aapka,<br>
+  Aapka Huzzi ❤️
+  </p>
+
  </div>
 </section>
 
@@ -204,61 +401,88 @@ canvas{position:fixed;inset:0;pointer-events:none;z-index:5}
  HUZZI ❤️ RIMMI — 2027
 </footer>
 
+<!-- Upload romantic.mp3 in your GitHub repository root -->
 <audio id="music" src="romantic.mp3" loop preload="none"></audio>
 
 <script>
 function go(id){
  document.getElementById(id).scrollIntoView({behavior:'smooth'});
 }
+
 function openSurprise(){
  document.getElementById('intro').style.display='none';
  document.getElementById('surprise').style.display='block';
  window.scrollTo(0,0);
+
  document.getElementById('music').play().catch(()=>{});
  startFireworks();
 }
+
 function showSecret(){
  document.getElementById('secret').style.display='block';
  startFireworks();
 }
+
 const canvas=document.getElementById('fireworks');
 const ctx=canvas.getContext('2d');
 let particles=[];
 let running=false;
-let fireworkTimer=null;
+
 function resize(){
  canvas.width=window.innerWidth;
  canvas.height=window.innerHeight;
 }
 window.addEventListener('resize',resize);
 resize();
+
 function burst(){
  let x=Math.random()*canvas.width;
  let y=Math.random()*canvas.height*.55;
+
  for(let i=0;i<55;i++){
   let a=Math.PI*2*i/55;
   let s=1+Math.random()*4;
+
   particles.push({
-   x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,life:75,
-   color:['#ffcf65','#ff385b','#ffffff'][Math.floor(Math.random()*3)]
+   x,y,
+   vx:Math.cos(a)*s,
+   vy:Math.sin(a)*s,
+   life:75,
+   color:['#ffcf65','#ff385b','#ffffff']
+    [Math.floor(Math.random()*3)]
   });
  }
 }
+
 function animate(){
  ctx.clearRect(0,0,canvas.width,canvas.height);
+
  particles.forEach(p=>{
-  p.x+=p.vx;p.y+=p.vy;p.vy+=.025;p.life--;
+  p.x+=p.vx;
+  p.y+=p.vy;
+  p.vy+=.025;
+  p.life--;
+
   ctx.globalAlpha=Math.max(0,p.life/75);
-  ctx.fillStyle=p.color;ctx.beginPath();ctx.arc(p.x,p.y,2,0,Math.PI*2);ctx.fill();
+  ctx.fillStyle=p.color;
+  ctx.beginPath();
+  ctx.arc(p.x,p.y,2,0,Math.PI*2);
+  ctx.fill();
  });
+
  particles=particles.filter(p=>p.life>0);
  ctx.globalAlpha=1;
+
  if(running)requestAnimationFrame(animate);
 }
+
 function startFireworks(){
  if(running)return;
- running=true;animate();fireworkTimer=setInterval(burst,850);
+ running=true;
+ animate();
+ setInterval(burst,850);
 }
 </script>
+
 </body>
 </html>
